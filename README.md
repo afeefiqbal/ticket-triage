@@ -18,9 +18,11 @@ If the model returns invalid JSON or the API call fails, the job retries once. I
 
 ## Setup
 
-From the project folder:
+Clone the project and install it:
 
 ```bash
+git clone https://github.com/afeefiqbal/ticket-triage.git
+cd ticket-triage
 composer install
 cp .env.example .env
 php artisan key:generate
